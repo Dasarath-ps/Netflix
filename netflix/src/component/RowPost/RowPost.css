@@ -1,0 +1,36 @@
+.row-posters {
+  color: #fff;
+  margin-left: 20px;
+  margin-top: 20px;
+}
+
+
+.posters {
+  padding: 5px;
+  display: flex;
+  overflow-x: scroll;
+  overflow-y: hidden;
+
+}
+
+.small-poster:hover,
+.img-poster:hover {
+  transform: scale(1.2);
+}
+
+.posters::-webkit-scrollbar {
+  display: none;
+}
+
+.img-poster {
+  border-radius: 10px;
+  height: 250px;
+  margin-right: 20px;
+  transition: all ease 1s;
+}
+
+.small-poster {
+  height: 150px;
+  transition: all ease 1s;
+  margin-right: 10px;
+}

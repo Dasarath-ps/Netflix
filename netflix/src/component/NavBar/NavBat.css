@@ -1,0 +1,22 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  background-color: #111;
+  align-items: center;
+
+}
+
+.logo {
+  position: relative;
+  left: 20px;
+  height: 80px;
+  width: 160px;
+  background-color: #111;
+}
+
+.avatar {
+  position: relative;
+  right: 20px;
+  height: 30px;
+  width: 30px;
+}
